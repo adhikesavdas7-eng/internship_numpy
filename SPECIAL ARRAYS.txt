@@ -1,0 +1,21 @@
+SPECIAL ARRAYS
+np.zeros
+np.ones
+np.eye
+np.arange
+np.linspace
+np.random.rand
+np.random.randn
+ARRAY ATTRIBUTES
+arr = np.array([[1, 2, 3], [4, 5, 6]])
+print(arr.shape)
+print(arr.ndim)
+print(arr.size)
+print(arr.dtype)
+COMBINING ARRAYS 
+np.vstack-->vertical
+np.hstack-->horizontal
+SAVING THE CURRESPONDING
+np.save('name.npy',arr)
+LOAD THE FILE
+loaded_arr = np.load('name.npy')
